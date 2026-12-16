@@ -1,0 +1,11 @@
+{
+  "name": "Spindle",
+  "version": "0.1.0",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "protein",
+      "read_technologies": []
+    }
+  ]
+}
